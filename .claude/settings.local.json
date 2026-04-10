@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import cv2; import mediapipe; import numpy; from pythonosc import udp_client; print\\('OK: toutes les dependances sont installees'\\)\")",
+      "Bash(python3 -c \"import pygame; print\\('pygame OK'\\)\")",
+      "Bash(python3 -c \"import subprocess; subprocess.Popen\\(['ffplay', '-version'], stdout=subprocess.PIPE, stderr=subprocess.PIPE\\).communicate\\(\\); print\\('ffplay OK'\\)\")",
+      "Bash(pip3 install:*)",
+      "Bash(brew install:*)"
+    ]
+  }
+}
